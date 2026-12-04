@@ -4,8 +4,8 @@
 
 Package: `{{project.name}}`
 Version: `{{project.version}}`
-Documentation: https://intl.beforesemicolon.com/documentation/
-Complete context: https://intl.beforesemicolon.com/llms-full.txt
+Documentation: [Intl documentation](https://intl.beforesemicolon.com/documentation/)
+Complete context: [Full Intl reference](https://intl.beforesemicolon.com/llms-full.txt)
 Versioned API records: https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@{{project.version}}/ai/index.json
 Package agent skill: https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@{{project.version}}/skills/beforesemicolon-intl/SKILL.md
 
@@ -238,13 +238,13 @@ For CDN use, load scripts in this order: Web Component, then Router and/or Intl.
 
 ## Canonical pages
 
-- https://intl.beforesemicolon.com/documentation/get-started
-- https://intl.beforesemicolon.com/documentation/guide-best-practices
-- https://intl.beforesemicolon.com/documentation/components/intl-locale
-- https://intl.beforesemicolon.com/documentation/components/intl-msg
-- https://intl.beforesemicolon.com/documentation/apis/create-intl
-- https://intl.beforesemicolon.com/documentation/apis/set-locale
-- https://intl.beforesemicolon.com/documentation/apis/load-locale
-- https://intl.beforesemicolon.com/documentation/formatters/intl-message
-- https://intl.beforesemicolon.com/documentation/formatters/intl-number
-- https://intl.beforesemicolon.com/documentation/formatters/intl-date-time
+- [Get started](https://intl.beforesemicolon.com/documentation/get-started)
+- [Best practices](https://intl.beforesemicolon.com/documentation/guide-best-practices)
+- [Intl locale component](https://intl.beforesemicolon.com/documentation/components/intl-locale)
+- [Intl message component](https://intl.beforesemicolon.com/documentation/components/intl-msg)
+- [Create an Intl runtime](https://intl.beforesemicolon.com/documentation/apis/create-intl)
+- [Set the active locale](https://intl.beforesemicolon.com/documentation/apis/set-locale)
+- [Load a locale](https://intl.beforesemicolon.com/documentation/apis/load-locale)
+- [Format a message](https://intl.beforesemicolon.com/documentation/formatters/intl-message)
+- [Format a number](https://intl.beforesemicolon.com/documentation/formatters/intl-number)
+- [Format a date and time](https://intl.beforesemicolon.com/documentation/formatters/intl-date-time)
