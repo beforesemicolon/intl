@@ -10,7 +10,7 @@ module.exports = {
     ],
   },
   transformIgnorePatterns: ['node_modules/(?!@formatjs/)'],
-  testEnvironment: 'jsdom',
+  testEnvironment: '<rootDir>/scripts/jest-environment-jsdom.cjs',
   collectCoverage: true,
   collectCoverageFrom: [
     'src/**/*.ts',
