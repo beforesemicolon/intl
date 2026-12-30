@@ -121,6 +121,7 @@
         "@beforesemicolon/builder": "^2.0.1",
         "@beforesemicolon/site-builder": "^1.12.0",
         "@eslint/js": "^10.0.1",
+        "@jest/environment-jsdom-abstract": "^30.5.2",
         "@types/jest": "^30.0.0",
         "@types/jsdom": "^30.0.0",
         "@typescript-eslint/eslint-plugin": "^8.71.0",
@@ -132,9 +133,9 @@
         "eslint-plugin-promise": "^7.3.0",
         "http-server": "^14.1.1",
         "jest": "^30.0.0",
-        "jest-environment-jsdom": "^30.0.0",
         "jest-util": "^30.5.1",
         "jsdom": "^31.0.0",
+        "jsdom-test": "npm:jsdom@^27.4.0",
         "nodemon": "^3.1.14",
         "npm-run-all2": "^9.0.0",
         "prettier": "3.10.3",
@@ -149,14 +150,14 @@
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
             "glob": "15.0.10",
-            "minimatch": "11.0.22"
+            "minimatch": "11.0.25"
         },
         "glob": {
             ".": "15.0.10",
-            "minimatch": "11.0.22"
+            "minimatch": "11.0.25"
         },
         "nodemon": {
-            "minimatch": "11.0.22"
+            "minimatch": "11.0.25"
         }
     }
 }
