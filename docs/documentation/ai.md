@@ -9,7 +9,7 @@ layout: document
 ## Versioned API reference
 
 Read `ai/index.json` in the installed package, or open the
-[Intl versioned index](https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.0/ai/index.json).
+[Intl versioned index](https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.1/ai/index.json).
 Use the index to fetch one API record at a time. The index and records come from
 the same npm tarball.
 
@@ -25,7 +25,7 @@ teardown.
 
 ## Package agent skill
 
-Install or open the [Build with Before Semicolon Intl skill](https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.0/skills/beforesemicolon-intl/SKILL.md).
+Install or open the [Build with Before Semicolon Intl skill](https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.1/skills/beforesemicolon-intl/SKILL.md).
 The same `skills/beforesemicolon-intl/SKILL.md` file ships in the npm tarball.
 Use it to choose the right record for the version in your project.
 

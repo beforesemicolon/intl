@@ -7,7 +7,7 @@ description: Build or debug scoped localization with @beforesemicolon/intl. Use 
 
 ## Read the packaged documentation
 
-This skill includes the complete public Intl reference for 0.5.0. It works
+This skill includes the complete public Intl reference for 0.5.1. It works
 after you copy the whole skill directory; runtime code and examples do not need
 to load this documentation.
 
@@ -104,13 +104,13 @@ registerLocale(webComponent)
 registerMessage(webComponent)
 ```
 
-**Switch the main locale on a no-build page.** For Intl 0.5.0, serve
+**Switch the main locale on a no-build page.** For Intl 0.5.1, serve
 `/locales/en.json` with `{"home":{"title":"Welcome"}}` and
 `/locales/pt.json` with `{"home":{"title":"Bem-vindo"}}`.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.0/dist/client.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.0/dist/client.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@beforesemicolon/intl@0.5.1/dist/client.js"></script>
 <intl-locale locale="en" fallback-locale="en" src-dir="/locales" fallback update-document>
   <h1><intl-msg key="home.title">Welcome</intl-msg></h1>
 </intl-locale>

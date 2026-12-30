@@ -6,7 +6,7 @@
         "start:routes": "esbuild route-locales.js --bundle --format=esm --platform=node --outfile=route-locales.bundle.mjs && node route-locales.bundle.mjs"
     },
     "dependencies": {
-        "@beforesemicolon/intl": "0.5.0",
+        "@beforesemicolon/intl": "0.5.1",
         "@beforesemicolon/markup": "1.22.0",
         "@beforesemicolon/web-component": "1.22.0"
     },
