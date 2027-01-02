@@ -149,11 +149,11 @@
     "overrides": {
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
-            "glob": "15.0.14",
+            "glob": "15.0.21",
             "minimatch": "11.0.25"
         },
         "glob": {
-            ".": "15.0.14",
+            ".": "15.0.21",
             "minimatch": "11.0.25"
         },
         "nodemon": {
